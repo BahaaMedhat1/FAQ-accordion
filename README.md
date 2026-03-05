@@ -33,8 +33,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add your solution URL here](https://github.com/BahaaMedhat1/FAQ-accordion)
-- Live Site URL: [Add live site URL here](https://bahaamedhat1.github.io/FAQ-accordion/)
+- Solution URL: [Repositiry URL](https://github.com/BahaaMedhat1/FAQ-accordion)
+- Live Site URL: [FAQ accordion Live](https://bahaamedhat1.github.io/FAQ-accordion/)
 
 ## My Process
 
